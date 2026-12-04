@@ -130,3 +130,6 @@ n = 10000 times:
 
 Analysis:
 Program is very fast and appears to be O(n) time complexity. Unnecessary instructions were avoided in the assembly program.
+
+Correctness:
+<img width="692" height="559" alt="image" src="https://github.com/user-attachments/assets/12240f53-6947-4ba8-83d9-ec79b7f43659" />
